@@ -1,4 +1,4 @@
-# QA Engineer Exam - Matt
+# QA Engineer - Matt
 
 ## How to Run
 1. Install dependencies:
