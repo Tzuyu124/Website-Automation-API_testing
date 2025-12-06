@@ -8,4 +8,5 @@
 
 ## Files
 - API tests are in the "API Testing" folder.
-- Manual test cases are in "Results & Documentation".
+- Screenshots of Results are in "Results & Documentation".
+- Manual Test Cases are in "Test Cases"
