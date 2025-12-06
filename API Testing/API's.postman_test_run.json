@@ -1,0 +1,154 @@
+{
+	"id": "9f10277f-fe25-4e9e-9b51-c446c7118e6f",
+	"name": "API's",
+	"timestamp": "2025-12-06T08:12:58.766Z",
+	"collection_id": "50616994-09068a4f-94a3-4425-8012-81c21176ba11",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 0,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-12-06T08:12:55.943Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "902fef52-7871-4467-8b42-a5c2c7ebc3d6",
+			"name": "Retrieve all users",
+			"url": "https://jsonplaceholder.typicode.com/users",
+			"time": 184,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				184
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "5d964220-298a-4959-aabf-de80c9c8af65",
+			"name": "Edge case all users",
+			"url": "https://jsonplaceholder.typicode.com/users/matt",
+			"time": 46,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				46
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "3c0cb000-5467-439a-8a23-4c77d76fe36e",
+			"name": "Retrieve a specific user",
+			"url": "https://jsonplaceholder.typicode.com/users/1",
+			"time": 40,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				40
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "e38bf068-cf85-4e92-bb08-1899edf46ee7",
+			"name": "Edge case Retrieve a specific user",
+			"url": "https://jsonplaceholder.typicode.com/users/90",
+			"time": 42,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				42
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "65c24ced-958b-4ed0-8fd7-04d411c584d5",
+			"name": "Create a new post with title and body",
+			"url": "https://jsonplaceholder.typicode.com/posts",
+			"time": 338,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				338
+			],
+			"allTests": [
+				{}
+			]
+		},
+		{
+			"id": "1ed38082-7b2d-452e-b33f-45ad6805dd85",
+			"name": "Update an existing post",
+			"url": "https://jsonplaceholder.typicode.com/posts/1",
+			"time": 713,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {},
+			"testPassFailCounts": {},
+			"times": [
+				713
+			],
+			"allTests": [
+				{}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 1363,
+	"collection": {
+		"requests": [
+			{
+				"id": "902fef52-7871-4467-8b42-a5c2c7ebc3d6",
+				"method": "GET"
+			},
+			{
+				"id": "5d964220-298a-4959-aabf-de80c9c8af65",
+				"method": "GET"
+			},
+			{
+				"id": "3c0cb000-5467-439a-8a23-4c77d76fe36e",
+				"method": "GET"
+			},
+			{
+				"id": "e38bf068-cf85-4e92-bb08-1899edf46ee7",
+				"method": "GET"
+			},
+			{
+				"id": "65c24ced-958b-4ed0-8fd7-04d411c584d5",
+				"method": "POST"
+			},
+			{
+				"id": "1ed38082-7b2d-452e-b33f-45ad6805dd85",
+				"method": "PUT"
+			}
+		]
+	}
+}
